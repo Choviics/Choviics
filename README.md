@@ -38,7 +38,7 @@ I enjoy building software end to end, from backends and APIs to web and mobile a
 
 **Languages**
 <p>
-  <img src="https://skillicons.dev/icons?i=py,ts,js,c,cpp,dart,md,latex&theme=dark" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,c,dart,md,latex&theme=dark" alt="Languages" />
 </p>
 
 **Backend & Frontend**
