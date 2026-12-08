@@ -1,26 +1,24 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=160&section=header&text=Vicente%20C%C3%B3rdova&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Santiago,%20Chile&descAlignY=58&descSize=16" alt="header" />
+  <img src="assets/banners/translator.svg" width="100%" alt="Hola, soy Vicente / Hi, I'm Vicente" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Choviics">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=520&lines=Software+Engineer+%F0%9F%92%BB;Computer+Engineering+graduate+%F0%9F%8E%93;Data+%26+Machine+Learning+%F0%9F%93%8A%F0%9F%A4%96;Fan+translations+%26+reverse+engineering+%F0%9F%8E%AE" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=CBA6F7&center=true&vCenter=true&width=520&lines=Software+Engineer+%F0%9F%92%BB;Cloud+Engineer+%E2%98%81%EF%B8%8F;Data+%26+Machine+Learning+%F0%9F%93%8A%F0%9F%A4%96;Fan+translations+%26+reverse+engineering+%F0%9F%8E%AE" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://me.vice-lab.org/" target="_blank"><img src="https://img.shields.io/badge/Website-me.vice--lab.org-7aa2f7?style=flat-square&logo=astro&logoColor=white" alt="Website"></a>
+  <a href="https://me.vice-lab.org/" target="_blank"><img src="https://img.shields.io/badge/Website-me.vice--lab.org-9b5de5?style=flat-square&logo=astro&logoColor=white" alt="Website"></a>
   <a href="https://www.linkedin.com/in/vicente-gabriel-c%C3%B3rdova-castillo-982564224/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:vgcordovacastillo@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-%23EA4335.svg?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
 ## 👋 About me
 
-I'm **Vicente**, a **Software Engineer** from Chile 🇨🇱 with a degree in Computer Engineering 🎓.
-I enjoy building software end to end, from backends and APIs to web and mobile apps, and I have a soft spot for **data**: data engineering, analysis and machine learning.
+I'm **Vicente**, a **Software & Cloud Engineer** from Chile 🇨🇱 with a degree in Computer Engineering 🎓.
+I enjoy building software end to end, from backends and APIs to web and mobile apps, deploying it on the cloud (AWS), and I have a soft spot for **data**: data engineering, analysis and machine learning.
 
-- 💼 Currently working as a **Software Engineer**
+- 💼 Currently working as a **Software & Cloud Engineer**
 - 🌱 Always learning something new around data, cloud and web
 - 🎮 In my free time I reverse-engineer games and make Spanish fan translations
 - 📫 Reach me through [LinkedIn](https://www.linkedin.com/in/vicente-gabriel-c%C3%B3rdova-castillo-982564224/) or [my website](https://me.vice-lab.org/)
@@ -95,4 +93,4 @@ I enjoy building software end to end, from backends and APIs to web and mobile a
   </picture>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=100&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:cba6f7,50:1b1640,100:0f0c29&height=100&section=footer" width="100%" alt="footer" />
