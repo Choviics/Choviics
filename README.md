@@ -60,7 +60,6 @@ I enjoy building software end to end, from backends and APIs to web and mobile a
 <p>
   <img src="assets/aws/s3.svg" width="48" height="48" alt="Amazon S3" title="Amazon S3" />
   <img src="assets/aws/glue.svg" width="48" height="48" alt="AWS Glue" title="AWS Glue" />
-  <img src="assets/aws/athena.svg" width="48" height="48" alt="Amazon Athena" title="Amazon Athena" />
   <img src="assets/aws/redshift.svg" width="48" height="48" alt="Amazon Redshift" title="Amazon Redshift" />
   <img src="assets/aws/quicksight.svg" width="48" height="48" alt="Amazon QuickSight" title="Amazon QuickSight" />
   <img src="assets/aws/lambda.svg" width="48" height="48" alt="AWS Lambda" title="AWS Lambda" />
