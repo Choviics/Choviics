@@ -4,10 +4,6 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=CBA6F7&center=true&vCenter=true&width=520&lines=Software+Engineer+%F0%9F%92%BB;Cloud+Engineer+%E2%98%81%EF%B8%8F;Data+%26+Machine+Learning+%F0%9F%93%8A%F0%9F%A4%96;Fan+translations+%26+reverse+engineering+%F0%9F%8E%AE" alt="Typing SVG" />
-</p>
-
-<p align="center">
   <a href="https://me.vice-lab.org/" target="_blank"><img src="https://img.shields.io/badge/Website-me.vice--lab.org-9b5de5?style=flat-square&logo=astro&logoColor=white" alt="Website"></a>
   <a href="https://www.linkedin.com/in/vicente-gabriel-c%C3%B3rdova-castillo-982564224/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:vgcordovacastillo@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-%23EA4335.svg?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"></a>
