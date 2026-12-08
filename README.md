@@ -1,114 +1,88 @@
-<div id="user-content-toc">
-<ul align="center">
-    <summary><h1 style="display: inline-block">Hi, welcome to my profile👋</h1></summary>
-    <a href="https://www.linkedin.com/in/vicente-gabriel-c%C3%B3rdova-castillo-982564224/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-    <a href="mailto:vgcordovacastillo@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-%23E4405F.svg?&style=flat-square&logo=gmail&logoColor=white" alt="Gmail"></a>
-  </ul>
-</div>
-
-  ## About me
-<p>
-Hello, it's a pleasure to meet you! My name is Vicente Córdova, and I hold a degree in Computer Engineering👨‍🎓. I'm 24 years old and from Chile. Throughout my academic journey, I’ve worked on projects involving machine learning🤖, data analysis📊 and software devlopment💻.
-
-One of my proudest achievements is a project designed to help students at Andrés Bello University learn about <a href="https://doi.org/10.60483/UNAB/EJTDDS">data structures in code</a>. This initiative demonstrates how each line of code functions and how it impacts the data, providing students with practical insights for their professional development.📝💡
-
-I’ve also developed an application that uses the DeepL API to translate TSV files from a video game🎮. I released a Spanish version of the game <a href="https://github.com/Ublyudok-kun/DAL_FANSUB">DAT Rio Reincarnation</a> and <a href="https://github.com/Choviics/DAL-REN-FANSUB">DAT Ren Dystopia</a>, along with an installer for these translated files.
- </p>
-  
-  
-## Experience with
-  - 📊 Data Science
-  - 🛠️ Data Engineering
-  - 📈 Data Analysis
-  - 🤖 Machine Learning
-  - 💻 Software
-
-
-## Skills
-- **Languages**:
-  
-  ![Python](https://img.shields.io/badge/Python%20-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-  ![TypeScript](https://img.shields.io/badge/TypeScript%20-3178c6.svg?style=for-the-badge&logo=typescript&logoColor=white)
-  ![C](https://img.shields.io/badge/C%20-%232370ED.svg?style=for-the-badge&logo=c&logoColor=white)
-  ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-  ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-
-- **BackEnd**:
-
-    ![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-    ![NestJS](https://img.shields.io/badge/NestJS-%233F4F75.svg?style=for-the-badge&logo=nest&logoColor=white)
-    ![ExpressJS](https://img.shields.io/badge/Express-000000.svg?style=for-the-badge&logo=express&logoColor=white)
-      ![Flask](https://img.shields.io/badge/-Flask-05122A?style=for-the-badge&logo=flask)
-
-- **FronEnd**:
-
-  ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-  ![Flutter](https://img.shields.io/badge/Flutter-05122A?style=for-the-badge&logo=flutter&logoColor=02569B)
-
-- **Data & Machine Learning**:
-
-  ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-  ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-  ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-  ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-  ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-  
-- **Database**:
-  
-  ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-  ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-- **Cloud & Hosting**:
-
-  ![FireBase](https://img.shields.io/badge/firebase-FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black)
-  ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-  ![Supabase](https://img.shields.io/badge/Supabase-000000?style=for-the-badge&logo=supabase)
-
-- **Version Controll & CI/CD**:
-
-    ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)&nbsp;
-    ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-    ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white)
-    ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-  
-- **IDEs & Tools**:
-  
-  ![Visual Studio Code](https://img.shields.io/badge/vscode-007ACC.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-  ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
-  ![Visual studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white)
-  ![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
-  ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-  ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-  ![Postman](https://img.shields.io/badge/postman-FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
-  ![VM](https://img.shields.io/badge/virtualbox-183A61.svg?style=for-the-badge&logo=virtualbox&logoColor=white)
-  ![Ubuntu](https://img.shields.io/badge/ubuntu-E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=white)
-
-- ⚙️ **GitHub Analytics**:
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=160&section=header&text=Vicente%20C%C3%B3rdova&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Santiago,%20Chile&descAlignY=58&descSize=16" alt="header" />
+</p>
 
 <p align="center">
   <a href="https://github.com/Choviics">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Choviics&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  </a>
-  <a href="https://github.com/Choviics">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Choviics&layout=compact&langs_count=8&theme=algolia"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=520&lines=Software+Engineer+%F0%9F%92%BB;Computer+Engineering+graduate+%F0%9F%8E%93;Data+%26+Machine+Learning+%F0%9F%93%8A%F0%9F%A4%96;Fan+translations+%26+reverse+engineering+%F0%9F%8E%AE" alt="Typing SVG" />
   </a>
 </p>
 
+<p align="center">
+  <a href="https://me.vice-lab.org/" target="_blank"><img src="https://img.shields.io/badge/Website-me.vice--lab.org-7aa2f7?style=flat-square&logo=astro&logoColor=white" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/vicente-gabriel-c%C3%B3rdova-castillo-982564224/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:vgcordovacastillo@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-%23EA4335.svg?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"></a>
+</p>
 
+## 👋 About me
 
-<!--
-**Choviics/Choviics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Vicente**, a **Software Engineer** from Chile 🇨🇱 with a degree in Computer Engineering 🎓.
+I enjoy building software end to end, from backends and APIs to web and mobile apps, and I have a soft spot for **data**: data engineering, analysis and machine learning.
 
-Here are some ideas to get you started:
+- 💼 Currently working as a **Software Engineer**
+- 🌱 Always learning something new around data, cloud and web
+- 🎮 In my free time I reverse-engineer games and make Spanish fan translations
+- 📫 Reach me through [LinkedIn](https://www.linkedin.com/in/vicente-gabriel-c%C3%B3rdova-castillo-982564224/) or [my website](https://me.vice-lab.org/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured work
 
+| Project | Description |
+| --- | --- |
+| 🎓 [Data structures learning tool](https://doi.org/10.60483/UNAB/EJTDDS) | Tool for students at Universidad Andrés Bello that shows how each line of code works and how it changes the data structure in memory. |
+| 🎮 [DAL-REN-FANSUB](https://github.com/Choviics/DAL-REN-FANSUB) | Spanish fan translation of *DATE A LIVE: Ren Dystopia*, plus a full guide on replacing the game's font to translate it into any language. |
+| 🎮 [DAL Rio Reincarnation (ES)](https://github.com/Ublyudok-kun/DAL_FANSUB) | Spanish release of *DATE A LIVE: Rio Reincarnation*, translated with a DeepL-powered TSV pipeline and shipped with an installer. |
+| 🖼️ [steam-artwork-viewer](https://github.com/Choviics/steam-artwork-viewer) | Chrome extension to preview, split and upload images and GIFs to your Steam profile showcases. |
+
+## 🛠️ Tech stack
+
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=py,ts,js,c,cpp,dart,md,latex&theme=dark" alt="Languages" />
+</p>
+
+**Backend & Frontend**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,bun,nestjs,express,flask,react,flutter,astro&theme=dark" alt="Backend and frontend" />
+</p>
+
+**Data & Machine Learning**
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pandas,numpy,jupyter&theme=dark" alt="Data and ML" />
+  <img src="https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
+</p>
+
+**Databases & Cloud**
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase,aws&theme=dark" alt="Databases and cloud" />
+</p>
+
+**DevOps & Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,bitbucket,docker,ubuntu,vscode,visualstudio,postman,notion&theme=dark" alt="DevOps and tools" />
+</p>
+
+## 📊 GitHub analytics
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Choviics&theme=tokyonight" alt="Profile details" />
+</p>
+
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Choviics&theme=tokyonight" alt="Stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Choviics&theme=tokyonight" alt="Most commit language" />
+</p>
+
+<p align="center">
+  <img height="170" src="https://streak-stats.demolab.com?user=Choviics&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Choviics/Choviics/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Choviics/Choviics/output/github-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Choviics/Choviics/output/github-snake.svg" />
+  </picture>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b27&height=100&section=footer" width="100%" alt="footer" />
