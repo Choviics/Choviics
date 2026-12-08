@@ -1,8 +1,46 @@
 # 🎨 Opciones de encabezado
 
+## ✨ Diseños propios (animados)
+
+Hechos a medida y guardados en el repo (`assets/banners/`), así que no dependen de ningún servicio externo. Los colores y textos se pueden ajustar.
+
+### T1 · Terminal
+
+Escribe comandos como en una consola: `whoami`, tu rol y tus intereses.
+
+<img src="assets/banners/terminal.svg" width="100%" />
+
+### T2 · Novela visual
+
+Cuadro de diálogo estilo VN con tu nombre, atardecer y ciudad; el texto se escribe solo. Guiño a tus traducciones.
+
+<img src="assets/banners/visual-novel.svg" width="100%" />
+
+### T3 · Editor de código
+
+Tu perfil como un objeto de TypeScript que aparece línea por línea.
+
+<img src="assets/banners/code.svg" width="100%" />
+
+### T4 · Neón
+
+Letras de neón que parpadean sobre una grilla retro.
+
+<img src="assets/banners/neon.svg" width="100%" />
+
+### T5 · Degradado y estrellas
+
+Nombre con degradado en movimiento, estrellas titilando y una estrella fugaz.
+
+<img src="assets/banners/gradient-stars.svg" width="100%" />
+
+---
+
 Elige un **color** (1–9) y una **forma/efecto** (A–F). Esta página es solo para elegir y se borra después.
 
-## Colores (forma: ola, efecto: fadeIn)
+## 🌊 Banners de capsule-render
+
+### Colores (forma: ola, efecto: fadeIn)
 
 ### 1 · Violeta
 
