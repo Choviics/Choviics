@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="assets/banners/translator.svg" width="100%" alt="Hola, soy Vicente / Hi, I'm Vicente" />
+  <img src="assets/banners/translator.svg?v=2" width="100%" alt="Hola, soy Vicente / Hi, I'm Vicente" />
 </p>
 
 <p align="center">
