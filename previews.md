@@ -4,6 +4,48 @@
 
 Hechos a medida y guardados en el repo (`assets/banners/`), así que no dependen de ningún servicio externo. Los colores y textos se pueden ajustar.
 
+## ✨ Tanda 2
+
+### T6 · Synthwave
+
+Atardecer retro de los 80: sol con franjas, montañas y una grilla neón que avanza.
+
+<img src="assets/banners/synthwave.svg" width="100%" />
+
+### T7 · Arcade
+
+Pantalla de título de videojuego retro con HI-SCORE, PRESS START parpadeando y efecto de tele antigua (CRT).
+
+<img src="assets/banners/arcade.svg" width="100%" />
+
+### T8 · Menú de decisiones (VN)
+
+El clásico menú de elección de novela visual; la selección va pasando por cada opción.
+
+<img src="assets/banners/vn-choices.svg" width="100%" />
+
+### T9 · Sakura nocturno
+
+Luna llena, rama de cerezo y pétalos cayendo, con tu nombre en katakana.
+
+<img src="assets/banners/sakura.svg" width="100%" />
+
+### T10 · Traductor
+
+Tu saludo va cambiando entre español, inglés y japonés, con una barra de “translating…”.
+
+<img src="assets/banners/translator.svg" width="100%" />
+
+### T11 · Aurora en los Andes
+
+Aurora animada sobre la silueta de la cordillera, con estrellas.
+
+<img src="assets/banners/aurora.svg" width="100%" />
+
+---
+
+## ✨ Tanda 1
+
 ### T1 · Terminal
 
 Escribe comandos como en una consola: `whoami`, tu rol y tus intereses.
