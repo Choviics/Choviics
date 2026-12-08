@@ -49,12 +49,23 @@ I enjoy building software end to end, from backends and APIs to web and mobile a
 **Data & Machine Learning**
 <p>
   <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pandas,numpy,jupyter&theme=dark" alt="Data and ML" />
-  <img src="https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
 </p>
 
 **Databases & Cloud**
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase,aws&theme=dark" alt="Databases and cloud" />
+</p>
+
+**AWS**
+<p>
+  <img src="assets/aws/s3.svg" width="48" height="48" alt="Amazon S3" title="Amazon S3" />
+  <img src="assets/aws/glue.svg" width="48" height="48" alt="AWS Glue" title="AWS Glue" />
+  <img src="assets/aws/athena.svg" width="48" height="48" alt="Amazon Athena" title="Amazon Athena" />
+  <img src="assets/aws/redshift.svg" width="48" height="48" alt="Amazon Redshift" title="Amazon Redshift" />
+  <img src="assets/aws/quicksight.svg" width="48" height="48" alt="Amazon QuickSight" title="Amazon QuickSight" />
+  <img src="assets/aws/lambda.svg" width="48" height="48" alt="AWS Lambda" title="AWS Lambda" />
+  <img src="assets/aws/ec2.svg" width="48" height="48" alt="Amazon EC2" title="Amazon EC2" />
+  <img src="assets/aws/rds.svg" width="48" height="48" alt="Amazon RDS" title="Amazon RDS" />
 </p>
 
 **DevOps & Tools**
