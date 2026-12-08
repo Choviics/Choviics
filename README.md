@@ -32,7 +32,6 @@ I enjoy building software end to end, from backends and APIs to web and mobile a
 | 🎮 [oreimo-es](https://github.com/christ-gm/oreimo-es) | Collaborative Spanish fan translation of the PSP visual novel *Oreimo Portable ga Tsuzuku Wake ga Nai* (~37,000 lines across both discs). I reverse-engineered the game's formats and built the tooling to extract, edit and re-insert the script into a playable ISO. |
 | 🎓 [Data structures learning tool](https://doi.org/10.60483/UNAB/EJTDDS) | Tool for students at Universidad Andrés Bello that shows how each line of code works and how it changes the data structure in memory. |
 | 🎮 [DAL-REN-FANSUB](https://github.com/Choviics/DAL-REN-FANSUB) | Spanish fan translation of *DATE A LIVE: Ren Dystopia*, plus a full guide on replacing the game's font to translate it into any language. |
-| 🎮 [DAL Rio Reincarnation (ES)](https://github.com/Ublyudok-kun/DAL_FANSUB) | Spanish release of *DATE A LIVE: Rio Reincarnation*, translated with a DeepL-powered TSV pipeline and shipped with an installer. |
 | 🖼️ [steam-artwork-viewer](https://github.com/Choviics/steam-artwork-viewer) | Chrome extension to preview, split and upload images and GIFs to your Steam profile showcases. |
 
 ## 🛠️ Tech stack
